@@ -78,7 +78,7 @@ footer { padding: 20px 20px 18px; text-align: center; font-size: .72rem; }
 footer a { color: rgba(244,238,226,.52); text-decoration: none; transition: color .18s ease; }
 footer a:hover, footer a:focus-visible { color: rgba(244,238,226,.82); }
 .modal { display: none; position: fixed; inset: 0; z-index: 1000; align-items: center; justify-content: center; padding: 22px; background: rgba(9,8,7,.68); backdrop-filter: blur(14px); }
-.modal-content { position: relative; width: auto; max-width: 96vw; max-height: 92vh; display: grid; grid-template-columns: auto minmax(280px, 380px); gap: 0; overflow: visible; padding: 0; align-items: stretch; }
+.modal-content { position: relative; width: auto; max-width: 96vw; max-height: 92vh; display: flex; gap: 0; overflow: visible; padding: 0; align-items: stretch; }
 .modal-art { position: relative; display: flex; align-items: stretch; justify-content: flex-end; min-height: 0; padding: 0; }
 .modal-content img { width: auto; height: auto; max-width: min(68vw, 760px); max-height: 82vh; object-fit: contain; display: block; filter: drop-shadow(0 22px 42px rgba(0,0,0,.42)); }
 .modal-nav { position: absolute; top: 0; bottom: 0; z-index: 3; width: clamp(58px, 8vw, 104px); border: 0; outline: 0; box-shadow: none; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0; color: rgba(244,238,226,.88); background: linear-gradient(90deg, rgba(0,0,0,.32), rgba(0,0,0,0)); transition: opacity .18s ease, color .18s ease, transform .18s ease; }
@@ -89,12 +89,12 @@ footer a:hover, footer a:focus-visible { color: rgba(244,238,226,.82); }
 .modal-nav:hover { color: #fcc446; transform: scaleX(1.08); }
 .modal-nav svg { width: clamp(34px, 4vw, 58px); height: min(46vh, 190px); display: block; overflow: visible; }
 .modal-nav polyline { fill: none; stroke: currentColor; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-.modal-text { padding: clamp(22px, 3vw, 38px); display: flex; flex-direction: column; justify-content: center; }
+.modal-text { width: 380px; min-width: 280px; padding: clamp(22px, 3vw, 38px); display: flex; flex-direction: column; justify-content: center; }
 .modal-text h2 { margin: 0 0 12px; font-size: clamp(1.45rem, 2.8vw, 3rem); line-height: 1.02; letter-spacing: 0; }
 .modal-text p { margin: 0; line-height: 1.5; }
 .modal-text a { width: fit-content; margin-top: 22px; min-height: 44px; display: inline-flex; align-items: center; padding: 12px 16px; text-decoration: none; font-weight: 1000; }
 .modal-close { position: absolute; top: 12px; right: 12px; z-index: 4; min-height: 34px; padding: 7px 11px; border: 0; cursor: pointer; font-size: .76rem; font-weight: 1000; text-transform: uppercase; letter-spacing: .08em; }
-@media (max-width: 860px) { .site-header { padding-top: 18px; } .exhibition-list, .socials, .modal-content { grid-template-columns: 1fr; } .gallery { grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); } .thumb img { min-height: 170px; } .modal { padding: 12px; } .modal-content { width: min(96vw, 680px); overflow: auto; } .modal-art { min-height: auto; } .modal-content img { width: 100%; max-width: 100%; max-height: 62vh; } .modal-nav { display: none; } }
+@media (max-width: 860px) { .site-header { padding-top: 18px; } .exhibition-list, .socials { grid-template-columns: 1fr; } .gallery { grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); } .thumb img { min-height: 170px; } .modal { padding: 12px; } .modal-content { flex-direction: column; width: min(96vw, 680px); overflow: auto; } .modal-text { width: auto; min-width: 0; } .modal-art { min-height: auto; } .modal-content img { width: 100%; max-width: 100%; max-height: 62vh; } .modal-nav { display: none; } }
 @media (max-width: 520px) { .exhibitions, .filter-panel, .gallery-shell, .contact-block, .site-header { width: min(100% - 22px, 1680px); } .logo-link img { max-width: calc(100vw - 22px); } .hero-copy { margin-top: 9px; } .hero-socials { margin-top: 11px; } .filter-line { margin-bottom: 8px; } .filters { display: flex; flex-wrap: wrap; gap: 6px; overflow: visible; padding-bottom: 0; } .filter-btn { min-width: 48px; font-size: .66rem; min-height: 29px; padding: 5px 8px; } .filter-btn[data-filter="all"] { min-width: 56px; } .gallery { grid-template-columns: 1fr; gap: 18px; } .socials a span { display: none; } .socials { grid-template-columns: repeat(4, 1fr); margin-top: 24px; } .socials a { min-width: 0; } }
 
 body.signal-wall { color: #f4eee2; background: #100d12; }
